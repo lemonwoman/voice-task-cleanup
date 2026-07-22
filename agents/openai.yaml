@@ -1,0 +1,4 @@
+interface:
+  display_name: "Voice Task Cleanup"
+  short_description: "Turn dictated speech into clear Codex tasks."
+  default_prompt: "Use $voice-task-cleanup to clean up my dictated request before acting on it."
